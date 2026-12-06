@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Khai Rentcar - Rental Mobil Jabodetabek, lepas kunci dan dengan sopir.">
+  <meta name="theme-color" content="#081226">
+  <title>Khai Rentcar | Rental Mobil Jabodetabek</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="container navbar">
+    <a class="logo" href="#home" aria-label="Khai Rentcar - Beranda">
+      <img src="images/logomemanjang.png" alt="Logo Khai Rentcar - Rental Mobil Jabodetabek">
+    </a>
+    <button class="hamburger" id="navToggle" type="button" aria-expanded="false" aria-controls="navLinks" aria-label="Buka menu navigasi">☰</button>
+    <nav class="nav-menu" id="navLinks" aria-label="Navigasi utama">
+      <a href="#home">Beranda</a>
+      <a href="#layanan">Layanan</a>
+      <a href="#galeri">Galeri</a>
+      <a href="#armada">Armada</a>
+      <a href="#faq">FAQ</a>
+      <a class="nav-cta" href="#booking">Booking Now</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <span class="eyebrow">Khai Rentcar | Rental Mobil Jabodetabek</span>
+        <h1>Perjalanan nyaman, dimulai dari sini.</h1>
+        <p>Khai Rentcar menyediakan pilihan rental mobil lepas kunci maupun dengan driver untuk kebutuhan perjalanan pribadi, keluarga, dan bisnis Anda.</p>
+        <div class="hero-buttons">
+          <a class="btn btn-primary" href="#booking">Pesan Kendaraan</a>
+          <a class="btn btn-light" href="#armada">Lihat Armada</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img class="hero-full-photo" src="images/latarmobil.jpeg" alt="Deretan mobil Khai Rentcar" fetchpriority="high">
+        <div class="hero-card">
+          <small>KHAI RENTCAR • JABODETABEK</small>
+          <h2>Siap menemani perjalanan Anda.</h2>
+          <p>Pilih layanan yang sesuai dengan kebutuhan perjalanan Anda.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALERI -->
+  <section class="gallery-section" id="galeri">
+    <div class="container">
+      <div class="section-heading">
+        <span class="eyebrow">Dokumentasi Khai Rentcar</span>
+        <h2>Galeri Khai Rentcar</h2>
+        <p>Lihat dokumentasi armada, perjalanan, dan aktivitas Khai Rentcar.</p>
+      </div>
+      <div class="gallery-panel">
+        <div class="gallery-carousel" id="galleryCarousel" aria-roledescription="carousel">
+          <button class="gallery-arrow gallery-prev" id="galleryPrev" type="button" aria-label="Foto sebelumnya">❮</button>
+          <div class="gallery-viewport">
+            <div class="gallery-track" id="galleryGrid" aria-live="polite">
+              <div class="gallery-empty">Memuat foto galeri...</div>
+            </div>
+          </div>
+          <button class="gallery-arrow gallery-next" id="galleryNext" type="button" aria-label="Foto berikutnya">❯</button>
+        </div>
+        <p class="gallery-public-note">Dokumentasi Khai Rentcar.</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="gallery-lightbox" id="galleryLightbox" role="dialog" aria-modal="true" aria-label="Pratinjau foto">
+    <button id="closeGalleryLightbox" type="button" aria-label="Tutup">×</button>
+    <img id="galleryLightboxImage" src="" alt="Foto galeri Khai Rentcar">
+  </div>
+
+  <!-- LAYANAN -->
+  <section id="layanan">
+    <div class="container">
+      <div class="section-heading">
+        <span class="eyebrow">Kenapa Khai Rentcar?</span>
+        <h2>Layanan yang fleksibel untuk perjalanan Anda</h2>
+        <p>Kami membantu Anda memilih opsi rental yang sesuai dengan kebutuhan dan rencana perjalanan.</p>
+      </div>
+      <div class="features-grid">
+        <article class="feature-card">
+          <div class="service-photo-frame"><img class="service-photo" src="images/lepaskunci.jpeg" alt="Layanan rental mobil lepas kunci" loading="lazy"></div>
+          <div class="feature-icon">🚘</div>
+          <h3>Pilihan Lepas Kunci</h3>
+          <p>Untuk Anda yang ingin mengatur perjalanan dan berkendara sendiri, sesuai persyaratan penyewaan.</p>
+        </article>
+        <article class="feature-card">
+          <div class="service-photo-frame"><img class="service-photo" src="images/dengansupir.jpeg" alt="Layanan rental mobil dengan driver" loading="lazy"></div>
+          <div class="feature-icon">🧑‍✈️</div>
+          <h3>Rental dengan Driver</h3>
+          <p>Pilihan perjalanan dengan driver untuk membantu Anda bepergian lebih praktis.</p>
+        </article>
+        <article class="feature-card">
+          <div class="service-photo-frame"><img class="service-photo" src="images/konsultasi.jpeg" alt="Konsultasi kebutuhan rental mobil" loading="lazy"></div>
+          <div class="feature-icon">🕒</div>
+          <h3>Konsultasi Kebutuhan</h3>
+          <p>Hubungi tim kami untuk menanyakan ketersediaan armada, durasi, dan detail layanan.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ARMADA -->
+  <section class="fleet-section" id="armada">
+    <div class="container">
+      <div class="section-heading">
+        <span class="eyebrow">Pilihan Kendaraan</span>
+        <h2>Armada</h2>
+        <p>Contoh kategori kendaraan. Konfirmasi tipe, tahun, dan ketersediaan unit melalui WhatsApp.</p>
+      </div>
+      <div class="fleet-slider">
+        <button class="fleet-arrow fleet-prev" id="fleetPrev" type="button" aria-label="Armada sebelumnya">❮</button>
+        <div class="fleet-grid" id="fleetTrack" tabindex="0" aria-label="Daftar armada, geser ke kiri atau kanan">
+      <article class="car-card fleet-card">
+        <div class="car-photo no-photo">
+          <img src="images/brio.png" alt="Foto Brio" loading="lazy" onerror="this.style.display='none';this.parentElement.classList.add('no-photo')">
+        </div>
+        <div class="car-content fleet-content">
+          <h3>Brio</h3>
+          <div class="tags"><span class="tag">5 Seat</span><span class="tag">Matic | Manual</span><span class="tag">Irit BBM</span></div>
+          <p>Mobil city car irit bahan bakar, lincah, dan nyaman untuk perjalanan dalam kota maupun aktivitas sehari-hari.</p>
+          <div class="car-bottom"><strong>Info unit</strong><a class="btn-wa" data-car="Brio" href="#booking">Tanya Ketersediaan Unit</a></div>
+        </div>
+      </article>
+      <article class="car-card fleet-card">
+        <div class="car-photo no-photo">
+          <img src="images/raize.png" alt="Foto Raize" loading="lazy" onerror="this.style.display='none';this.parentElement.classList.add('no-photo')">
+        </div>
+        <div class="car-content fleet-content">
+          <h3>Raize</h3>
+          <div class="tags"><span class="tag">Rental mobil</span><span class="tag">Tanya ketersediaan</span></div>
+          <p>Hubungi kami untuk informasi tipe unit, tahun kendaraan, harga, dan ketersediaan.</p>
+          <div class="car-bottom"><strong>Info unit</strong><a class="btn-wa" data-car="Raize" href="#booking">Tanya Unit</a></div>
+        </div>
+      </article>
+      <article class="car-card fleet-card">
+        <div class="car-photo no-photo">
+          <img src="images/avanza.png" alt="Foto Avanza" loading="lazy" onerror="this.style.display='none';this.parentElement.classList.add('no-photo')">
+        </div>
+        <div class="car-content fleet-content">
+          <h3>Avanza</h3>
+          <div class="tags"><span class="tag">Rental mobil</span><span class="tag">Tanya ketersediaan</span></div>
+          <p>Hubungi kami untuk informasi tipe unit, tahun kendaraan, harga, dan ketersediaan.</p>
+          <div class="car-bottom"><strong>Info unit</strong><a class="btn-wa" data-car="Avanza" href="#booking">Tanya Unit</a></div>
+        </div>
+      </article>
+      <article class="car-card fleet-card">
+        <div class="car-photo no-photo">
+          <img src="images/xenia.png" alt="Foto Xenia" loading="lazy" onerror="this.style.display='none';this.parentElement.classList.add('no-photo')">
+        </div>
+        <div class="car-content fleet-content">
+          <h3>Xenia</h3>
+          <div class="tags"><span class="tag">Rental mobil</span><span class="tag">Tanya ketersediaan</span></div>
+          <p>Hubungi kami untuk informasi tipe unit, tahun kendaraan, harga, dan ketersediaan.</p>
+          <div class="car-bottom"><strong>Info unit</strong><a class="btn-wa" data-car="Xenia" href="#booking">Tanya Unit</a></div>
+        </div>
+      </article>
+      <article class="car-card fleet-card">
+        <div class="car-photo no-photo">
+          <img src="images/br-v.png" alt="Foto BR-V" loading="lazy" onerror="this.style.display='none';this.parentElement.classList.add('no-photo')">
+        </div>
+        <div class="car-content fleet-content">
+          <h3>BR-V</h3>
+          <div class="tags"><span class="tag">Rental mobil</span><span class="tag">Tanya ketersediaan</span></div>
+          <p>Hubungi kami untuk informasi tipe unit, tahun kendaraan, harga, dan ketersediaan.</p>
+          <div class="car-bottom"><strong>Info unit</strong><a class="btn-wa" data-car="BR-V" href="#booking">Tanya Unit</a></div>
+        </div>
+      </article>
+      <article class="car-card fleet-card">
+        <div class="car-photo no-photo">
+          <img src="images/veloz.png" alt="Foto Veloz" loading="lazy" onerror="this.style.display='none';this.parentElement.classList.add('no-photo')">
+        </div>
+        <div class="car-content fleet-content">
+          <h3>Veloz</h3>
+          <div class="tags"><span class="tag">Rental mobil</span><span class="tag">Tanya ketersediaan</span></div>
+          <p>Hubungi kami untuk informasi tipe unit, tahun kendaraan, harga, dan ketersediaan.</p>
+          <div class="car-bottom"><strong>Info unit</strong><a class="btn-wa" data-car="Veloz" href="#booking">Tanya Unit</a></div>
+        </div>
+      </article>
+      <article class="car-card fleet-card">
+        <div class="car-photo no-photo">
+          <img src="images/stargazer.png" alt="Foto Stargazer" loading="lazy" onerror="this.style.display='none';this.parentElement.classList.add('no-photo')">
+        </div>
+        <div class="car-content fleet-content">
+          <h3>Stargazer</h3>
+          <div class="tags"><span class="tag">Rental mobil</span><span class="tag">Tanya ketersediaan</span></div>
+          <p>Hubungi kami untuk informasi tipe unit, tahun kendaraan, harga, dan ketersediaan.</p>
+          <div class="car-bottom"><strong>Info unit</strong><a class="btn-wa" data-car="Stargazer" href="#booking">Tanya Unit</a></div>
+        </div>
+      </article>
+      <article class="car-card fleet-card">
+        <div class="car-photo no-photo">
+          <img src="images/stargazer-cartenz.png" alt="Foto Stargazer Cartenz" loading="lazy" onerror="this.style.display='none';this.parentElement.classList.add('no-photo')">
+        </div>
+        <div class="car-content fleet-content">
+          <h3>Stargazer Cartenz</h3>
+          <div class="tags"><span class="tag">Rental mobil</span><span class="tag">Tanya ketersediaan</span></div>
+          <p>Hubungi kami untuk informasi tipe unit, tahun kendaraan, harga, dan ketersediaan.</p>
+          <div class="car-bottom"><strong>Info unit</strong><a class="btn-wa" data-car="Stargazer Cartenz" href="#booking">Tanya Unit</a></div>
+        </div>
+      </article>
+      <article class="car-card fleet-card">
+        <div class="car-photo no-photo">
+          <img src="images/kona.png" alt="Foto Kona" loading="lazy" onerror="this.style.display='none';this.parentElement.classList.add('no-photo')">
+        </div>
+        <div class="car-content fleet-content">
+          <h3>Kona</h3>
+          <div class="tags"><span class="tag">Rental mobil</span><span class="tag">Tanya ketersediaan</span></div>
+          <p>Hubungi kami untuk informasi tipe unit, tahun kendaraan, harga, dan ketersediaan.</p>
+          <div class="car-bottom"><strong>Info unit</strong><a class="btn-wa" data-car="Kona" href="#booking">Tanya Unit</a></div>
+        </div>
+      </article>
+      <article class="car-card fleet-card">
+        <div class="car-photo no-photo">
+          <img src="images/x-force.png" alt="Foto X-Force" loading="lazy" onerror="this.style.display='none';this.parentElement.classList.add('no-photo')">
+        </div>
+        <div class="car-content fleet-content">
+          <h3>X-Force</h3>
+          <div class="tags"><span class="tag">Rental mobil</span><span class="tag">Tanya ketersediaan</span></div>
+          <p>Hubungi kami untuk informasi tipe unit, tahun kendaraan, harga, dan ketersediaan.</p>
+          <div class="car-bottom"><strong>Info unit</strong><a class="btn-wa" data-car="X-Force" href="#booking">Tanya Unit</a></div>
+        </div>
+      </article>
+      <article class="car-card fleet-card">
+        <div class="car-photo no-photo">
+          <img src="images/hiace-commuter.png" alt="Foto Hiace Commuter" loading="lazy" onerror="this.style.display='none';this.parentElement.classList.add('no-photo')">
+        </div>
+        <div class="car-content fleet-content">
+          <h3>Hiace Commuter</h3>
+          <div class="tags"><span class="tag">Rental mobil</span><span class="tag">Tanya ketersediaan</span></div>
+          <p>Hubungi kami untuk informasi tipe unit, tahun kendaraan, harga, dan ketersediaan.</p>
+          <div class="car-bottom"><strong>Info unit</strong><a class="btn-wa" data-car="Hiace Commuter" href="#booking">Tanya Unit</a></div>
+        </div>
+      </article>
+      <article class="car-card fleet-card">
+        <div class="car-photo no-photo">
+          <img src="images/hiace-premio-luxury.png" alt="Foto Hiace Premio Luxury" loading="lazy" onerror="this.style.display='none';this.parentElement.classList.add('no-photo')">
+        </div>
+        <div class="car-content fleet-content">
+          <h3>Hiace Premio Luxury</h3>
+          <div class="tags"><span class="tag">Rental mobil</span><span class="tag">Tanya ketersediaan</span></div>
+          <p>Hubungi kami untuk informasi tipe unit, tahun kendaraan, harga, dan ketersediaan.</p>
+          <div class="car-bottom"><strong>Info unit</strong><a class="btn-wa" data-car="Hiace Premio Luxury" href="#booking">Tanya Unit</a></div>
+        </div>
+      </article>
+      <article class="car-card fleet-card">
+        <div class="car-photo no-photo">
+          <img src="images/innova-reborn.png" alt="Foto Innova Reborn" loading="lazy" onerror="this.style.display='none';this.parentElement.classList.add('no-photo')">
+        </div>
+        <div class="car-content fleet-content">
+          <h3>Innova Reborn</h3>
+          <div class="tags"><span class="tag">Rental mobil</span><span class="tag">Tanya ketersediaan</span></div>
+          <p>Hubungi kami untuk informasi tipe unit, tahun kendaraan, harga, dan ketersediaan.</p>
+          <div class="car-bottom"><strong>Info unit</strong><a class="btn-wa" data-car="Innova Reborn" href="#booking">Tanya Unit</a></div>
+        </div>
+      </article>
+      <article class="car-card fleet-card">
+        <div class="car-photo no-photo">
+          <img src="images/zenix.png" alt="Foto Zenix" loading="lazy" onerror="this.style.display='none';this.parentElement.classList.add('no-photo')">
+        </div>
+        <div class="car-content fleet-content">
+          <h3>Zenix</h3>
+          <div class="tags"><span class="tag">Rental mobil</span><span class="tag">Tanya ketersediaan</span></div>
+          <p>Hubungi kami untuk informasi tipe unit, tahun kendaraan, harga, dan ketersediaan.</p>
+          <div class="car-bottom"><strong>Info unit</strong><a class="btn-wa" data-car="Zenix" href="#booking">Tanya Unit</a></div>
+        </div>
+      </article>
+      <article class="car-card fleet-card">
+        <div class="car-photo no-photo">
+          <img src="images/zenix-hybrid.png" alt="Foto Zenix Hybrid" loading="lazy" onerror="this.style.display='none';this.parentElement.classList.add('no-photo')">
+        </div>
+        <div class="car-content fleet-content">
+          <h3>Zenix Hybrid</h3>
+          <div class="tags"><span class="tag">Rental mobil</span><span class="tag">Tanya ketersediaan</span></div>
+          <p>Hubungi kami untuk informasi tipe unit, tahun kendaraan, harga, dan ketersediaan.</p>
+          <div class="car-bottom"><strong>Info unit</strong><a class="btn-wa" data-car="Zenix Hybrid" href="#booking">Tanya Unit</a></div>
+        </div>
+      </article>
+      <article class="car-card fleet-card">
+        <div class="car-photo no-photo">
+          <img src="images/camry.png" alt="Foto Camry" loading="lazy" onerror="this.style.display='none';this.parentElement.classList.add('no-photo')">
+        </div>
+        <div class="car-content fleet-content">
+          <h3>Camry</h3>
+          <div class="tags"><span class="tag">Rental mobil</span><span class="tag">Tanya ketersediaan</span></div>
+          <p>Hubungi kami untuk informasi tipe unit, tahun kendaraan, harga, dan ketersediaan.</p>
+          <div class="car-bottom"><strong>Info unit</strong><a class="btn-wa" data-car="Camry" href="#booking">Tanya Unit</a></div>
+        </div>
+      </article>
+      <article class="car-card fleet-card">
+        <div class="car-photo no-photo">
+          <img src="images/alphard.png" alt="Foto Alphard" loading="lazy" onerror="this.style.display='none';this.parentElement.classList.add('no-photo')">
+        </div>
+        <div class="car-content fleet-content">
+          <h3>Alphard</h3>
+          <div class="tags"><span class="tag">Rental mobil</span><span class="tag">Tanya ketersediaan</span></div>
+          <p>Hubungi kami untuk informasi tipe unit, tahun kendaraan, harga, dan ketersediaan.</p>
+          <div class="car-bottom"><strong>Info unit</strong><a class="btn-wa" data-car="Alphard" href="#booking">Tanya Unit</a></div>
+        </div>
+      </article>
+        </div>
+        <button class="fleet-arrow fleet-next" id="fleetNext" type="button" aria-label="Armada berikutnya">❯</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- BOOKING -->
+  <section id="booking">
+    <div class="container">
+      <div class="booking">
+        <div class="booking-info">
+          <span class="eyebrow">Reservasi</span>
+          <h2>Rencanakan perjalanan Anda bersama kami.</h2>
+          <div class="booking-image">
+            <img src="images/citycar.png" alt="City Car Khai Rentcar" loading="lazy">
+          </div>
+          <p>Isi detail kebutuhan rental. Pesanan akan disiapkan sebagai pesan WhatsApp.</p>
+          <ol class="steps">
+            <li><span class="step">1</span>Isi data dan kebutuhan kendaraan</li>
+            <li><span class="step">2</span>Periksa detail pesanan di WhatsApp</li>
+            <li><span class="step">3</span>Konfirmasi harga dan ketersediaan unit</li>
+          </ol>
+        </div>
+
+        <form class="booking-form" id="bookingForm">
+          <h3>Formulir Booking</h3>
+          <div class="form-grid">
+            <div class="field">
+              <label for="nama">Nama lengkap</label>
+              <input id="nama" name="nama" type="text" placeholder="Nama Anda" autocomplete="name" required>
+            </div>
+            <div class="field">
+              <label for="telepon">Nomor WhatsApp</label>
+              <input id="telepon" name="telepon" type="tel" placeholder="08xxxxxxxxxx" autocomplete="tel" required>
+            </div>
+            <div class="field">
+              <label for="jenis">Jenis layanan</label>
+              <select id="jenis" name="jenis" required>
+                <option value="">Pilih layanan</option>
+                <option>Lepas kunci</option>
+                <option>Dengan driver</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="mobil">Kategori kendaraan</label>
+              <select id="mobil" name="mobil" required>
+                <option value="">Pilih kendaraan</option>
+            <option>Brio</option>
+            <option>Raize</option>
+            <option>Avanza</option>
+            <option>Xenia</option>
+            <option>BR-V</option>
+            <option>Veloz</option>
+            <option>Stargazer</option>
+            <option>Stargazer Cartenz</option>
+            <option>Kona</option>
+            <option>X-Force</option>
+            <option>Hiace Commuter</option>
+            <option>Hiace Premio Luxury</option>
+            <option>Innova Reborn</option>
+            <option>Zenix</option>
+            <option>Zenix Hybrid</option>
+            <option>Camry</option>
+            <option>Alphard</option>
+                <option>Lainnya / konsultasi</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="tanggal">Tanggal mulai</label>
+              <input id="tanggal" name="tanggal" type="date" required>
+            </div>
+            <div class="field">
+              <label for="durasi">Durasi sewa</label>
+              <input id="durasi" name="durasi" type="text" placeholder="Contoh: 2 hari" required>
+            </div>
+            <div class="field full">
+              <label for="lokasi">Lokasi penjemputan / area</label>
+              <input id="lokasi" name="lokasi" type="text" placeholder="Contoh: Karawang, Jakarta Timur">
+            </div>
+            <div class="field full">
+              <label for="catatan">Catatan / tujuan perjalanan</label>
+              <textarea id="catatan" name="catatan" placeholder="Tuliskan tujuan perjalanan atau kebutuhan lainnya"></textarea>
+            </div>
+          </div>
+          <button class="submit" type="submit">Kirim Booking via WhatsApp</button>
+          <p class="form-note">Pesanan belum terkonfirmasi sebelum mendapat balasan dari admin.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="container">
+      <div class="section-heading">
+        <span class="eyebrow">FAQ</span>
+        <h2>Pertanyaan yang sering diajukan</h2>
+        <p>Informasi awal sebelum Anda melakukan pemesanan.</p>
+      </div>
+      <div class="faq">
+        <details class="faq-item">
+          <summary>Apakah tersedia rental lepas kunci?</summary>
+          <p>Tersedia pilihan layanan lepas kunci. Persyaratan dan ketersediaan unit perlu dikonfirmasi terlebih dahulu.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Apakah bisa menyewa mobil dengan driver?</summary>
+          <p>Anda dapat memilih layanan dengan driver melalui formulir booking dan menanyakan detail perjalanan kepada admin.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Bagaimana cara mengetahui harga sewa?</summary>
+          <p>Harga dapat berbeda berdasarkan tipe kendaraan, tanggal, durasi, dan jenis layanan. Hubungi admin untuk mendapatkan penawaran.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Apakah booking langsung terkonfirmasi?</summary>
+          <p>Belum. Booking terkonfirmasi setelah admin memeriksa ketersediaan kendaraan dan menyepakati detail pemesanan.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-column">
+        <h3 class="footer-brand-title">PT. Khai Mahenia Trans</h3>
+        <p>Rental mobil Jabodetabek dengan pilihan layanan lepas kunci dan dengan driver. Hubungi kami untuk informasi armada dan pemesanan.</p>
+      </div>
+      <div class="footer-column">
+        <h4>Navigasi</h4>
+        <div class="footer-links">
+          <a href="#home">Beranda</a>
+          <a href="#layanan">Layanan</a>
+          <a href="#galeri">Galeri</a>
+          <a href="#armada">Armada</a>
+          <a href="#booking">Booking</a>
+        </div>
+      </div>
+      <div class="footer-column">
+        <h4>Hubungi Kami</h4>
+        <div class="footer-links">
+          <a href="#booking">Formulir pemesanan</a>
+          <span>Jakarta Timur, DKI Jakarta</span>
+        </div>
+        <h4 class="footer-social-heading">Ikuti Kami</h4>
+        <div class="social-links" aria-label="Media sosial Khai Rentcar">
+          <a class="social-link" href="https://www.instagram.com/khai.rentcar" target="_blank" rel="noopener noreferrer" aria-label="Instagram Khai Rentcar" title="Instagram">
+            <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M7.8 2h8.4A5.8 5.8 0 0 1 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8A5.8 5.8 0 0 1 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2zm0 2A3.8 3.8 0 0 0 4 7.8v8.4A3.8 3.8 0 0 0 7.8 20h8.4a3.8 3.8 0 0 0 3.8-3.8V7.8A3.8 3.8 0 0 0 16.2 4H7.8zm4.2 3a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6zm5.25-3.5a1.25 1.25 0 1 1 0 2.5 1.25 1.25 0 0 1 0-2.5z"/></svg>
+          </a>
+          <a class="social-link" href="https://www.facebook.com/rentalmobilsejabodetabek/" target="_blank" rel="noopener noreferrer" aria-label="Facebook Khai Rentcar" title="Facebook">
+            <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M13.5 22v-8.7h2.92l.44-3.4H13.5V7.73c0-.98.27-1.65 1.68-1.65H17V3.04C16.68 3 15.58 2.9 14.3 2.9c-2.67 0-4.5 1.63-4.5 4.63V9.9H6.78v3.4H9.8V22h3.7z"/></svg>
+          </a>
+          <a class="social-link" href="https://www.tiktok.com/@khai.rentcar" target="_blank" rel="noopener noreferrer" aria-label="TikTok Khai Rentcar" title="TikTok">
+            <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M19.6 6.7a4.9 4.9 0 0 1-3.8-4.3V2h-3.4v13.4a2.9 2.9 0 1 1-2.9-2.9c.3 0 .6 0 .9.1V9.1a6.3 6.3 0 1 0 5.4 6.2V8.8a8.2 8.2 0 0 0 4.8 1.5V6.9c-.3 0-.7-.1-1-.2z"/></svg>
+          </a>
+        </div>
+        <p class="social-caption">Terhubung dengan Khai Rentcar di media sosial.</p>
+      </div>
+    </div>
+    <div class="copyright">© <span id="year"></span> PT. Khai Mahenia Trans. Seluruh hak cipta dilindungi.</div>
+  </div>
+</footer>
+
+<a class="floating floating-whatsapp" id="floatingWhatsapp" href="https://wa.me/6281287861770" target="_blank" rel="noopener noreferrer" aria-label="Chat WhatsApp Khai Rentcar">WhatsApp Kami</a>
+
+<div class="mobile-bar mobile-bottom-bar">
+  <a class="armada-link" href="#armada">Lihat Armada</a>
+  <a class="wa-link" href="#booking">Booking WhatsApp</a>
+</div>
+
+<script src="script.js" defer></script>
+</body>
+</html>
