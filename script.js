@@ -251,6 +251,60 @@ document.addEventListener("DOMContentLoaded", () => {
   }
 
   /* ---------------------------------------------------------
+     3c. RATAKAN FOTO MOBIL KE TENGAH KOTAK
+     Memotong ruang transparan berlebih di tepi PNG, sehingga
+     mobil benar-benar berada di tengah (kiri-kanan & atas-bawah).
+     --------------------------------------------------------- */
+  const centerCarImage = (img) => {
+    if (img.dataset.centered || !img.naturalWidth) return;
+    img.dataset.centered = "1";
+
+    try {
+      const w = img.naturalWidth;
+      const h = img.naturalHeight;
+      const canvas = document.createElement("canvas");
+      canvas.width = w;
+      canvas.height = h;
+      const ctx = canvas.getContext("2d", { willReadFrequently: true });
+      ctx.drawImage(img, 0, 0);
+
+      const data = ctx.getImageData(0, 0, w, h).data;
+      let minX = w, minY = h, maxX = -1, maxY = -1;
+
+      for (let y = 0; y < h; y++) {
+        for (let x = 0; x < w; x++) {
+          if (data[(y * w + x) * 4 + 3] > 24) {
+            if (x < minX) minX = x;
+            if (x > maxX) maxX = x;
+            if (y < minY) minY = y;
+            if (y > maxY) maxY = y;
+          }
+        }
+      }
+
+      if (maxX < 0) return; // gambar kosong / tanpa transparansi
+
+      const bw = maxX - minX + 1;
+      const bh = maxY - minY + 1;
+      // Lewati jika sudah hampir penuh (foto biasa tanpa latar transparan)
+      if (bw > w * 0.96 && bh > h * 0.96) return;
+
+      const out = document.createElement("canvas");
+      out.width = bw;
+      out.height = bh;
+      out.getContext("2d").drawImage(canvas, minX, minY, bw, bh, 0, 0, bw, bh);
+      img.src = out.toDataURL("image/png");
+    } catch (err) {
+      // Dibuka lewat file:// atau lintas domain: biarkan tampil apa adanya
+    }
+  };
+
+  document.querySelectorAll(".car-photo img").forEach((img) => {
+    if (img.complete) centerCarImage(img);
+    else img.addEventListener("load", () => centerCarImage(img), { once: true });
+  });
+
+  /* ---------------------------------------------------------
      4. TOMBOL "TANYA UNIT" -> ISI PILIHAN MOBIL DI FORM
      --------------------------------------------------------- */
   const carSelect = $("mobil");
